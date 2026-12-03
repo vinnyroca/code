@@ -3,25 +3,25 @@
 ---
 
 $base-font-family: 'Funnel Sans', 'Noto Sans', 'Roboto', sans-serif;
-// $base-font-size:   16px !default;
+ $base-font-size:   17px !default;
 // $base-font-weight: 350 !default;
 // $small-font-size:  $base-font-size * 0.875 !default;
 // $base-line-height: 1.5 !default;
 
 // $spacing-unit:     30px !default;
 
-$text-color:       			 #CECDC3 !default;
-$background-color:		#100F0F !default;
-$brand-color:      rgb(206, 93, 151)!default;
+$text-color:       		rgb(16, 15, 15)!default;//	rgb(242, 240, 229) !default;// #CECDC3 !default;
+$background-color:		#FFFCF0!default;//	#100F0F !default;
+$brand-color:   rgb(160, 47, 111) !default;//  rgb(206, 93, 151)!default;
 
-$grey-color:        rgb(206, 93, 151)!default;
+$grey-color:    rgb(160, 47, 111) !default;//  rgb(206, 93, 151)!default;
 // $grey-color-light: $brand-color !default !default;
 // $grey-color-dark:  $brand-color !default !default;
 
 // $table-text-align: left !default;
 
 // // Width of the content area
-$content-width:    1000px !default;
+$content-width:    800px !default;
 
 // $on-palm:          600px !default;
 // $on-laptop:        940px !default;
@@ -66,7 +66,8 @@ blockquote {
 
 .site-footer{
 
-  border-color: #282726;
+  border-top: none;
+  //border-color: #282726;
 }
 
 .highlight{
@@ -92,21 +93,23 @@ main{
 
 
 code{
-  background-color: rgb(36, 36, 36);
+  //background-color: rgb(36, 36, 36);
+   background-color: rgb(242, 240, 229);
   font-size: $base-font-size*.8;
   line-height: $base-line-height* 0.8!important;
   border-radius: 5px;
 }
 
 .site-header {
-  position: fixed;
-  top: 0;
-  left: 0;
+  // position: fixed;
+  // top: 0;
+  // left: 0;
   width: 100%;
-  z-index: 1000;
+  // z-index: 1000;
   background-color: $background-color;
   border-top: none;
-  border-bottom-color: #282726;
+  border-bottom: none;
+  //border-bottom-color: #282726;
   vertical-align: middle;
   
 
@@ -219,6 +222,7 @@ h2.weekname{
 }
 .page-content{
   padding-bottom: 0px;
+  padding-top:0px;
 }
 
 .day-content {
@@ -306,14 +310,16 @@ h2.weekname{
 }
 }
 
-
+.wrapper{
+  
+}
 
 .page-with-toc {
   display: flex;
     gap: 1rem;
-    padding-top: 40px;
+    //padding-top: 40px;
   align-items: flex-start;
-  max-width: 1000px;  
+  max-width: 800px;  
   margin: 0 auto;       
     
 }
@@ -330,7 +336,7 @@ h2.weekname{
 .table-with-toc {
   display: flex;
     gap: 1rem;
-    padding-top: 40px;
+    //padding-top: 40px;
   align-items: flex-start;
   max-width: auto;  
   margin: 0 auto;       
@@ -354,7 +360,7 @@ h2.weekname{
 @media screen and (min-width: 1000px) {
   .toc-sidebar {
     display: block;
-    width: 200px;
+    // width: 200px;
     flex-shrink: 0;
     position: sticky;
     top: 4rem;
@@ -369,22 +375,23 @@ h2.weekname{
 
   }
   .post-content{
-    border-right-style: solid;
-    border-right-width: 1px;
-    border-right-color: #282726;
-    border-left-style: solid;
-    border-left-width: 1px;
-    border-left-color: #282726;
-    padding: 20px;
+    //border-right-style: solid;
+    //border-right-width: 1px;
+    //border-right-color: #282726;
+    //border-left-style: solid;
+    //border-left-width: 1px;
+    //border-left-color: #282726;
+    //padding: 20px;
+    //padding-top: 20px;
 
 
    
   }
 .page-with-toc {
   padding-top: 20px;
-    border-right-style: solid;
-    border-right-width: 1px;
-    border-right-color: #282726;
+    //border-right-style: solid;
+    //border-right-width: 1px;
+    //border-right-color: #282726;
 
 }
 
@@ -392,7 +399,7 @@ h2.weekname{
     list-style: none;
     margin: 0;
     padding: 0;
-    padding-bottom: 20px;
+   // padding-bottom: 20px;
         border-bottom-style: solid;
     border-bottom-width: 1px;
     border-bottom-color: #282726;
@@ -408,5 +415,14 @@ h2.weekname{
     text-decoration: none;
       
     }
+  
+
+}
+
+.page-link{
+  margin-right: 15px !important;
+  border-style: solid;
+  border: 1px !important;
+  border-color: #282726 !important;
 }
 
